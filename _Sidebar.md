@@ -3,7 +3,7 @@
 * [[Home]]
 * [[Instalation & requirements]]
 * [[Suggested Keybinds]]
-* [[Progress Tree]]
+* [[Progression (Meta)]]
 
 ### Mods
 
@@ -14,7 +14,7 @@
 ### Cooking
 
 * [[Cooking Mods]]
-* [[Cooking Recipes]] (Meta)
+* [[Cooking Recipes (Meta)]]
 
 ### Combat and Exploration
 
