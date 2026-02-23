@@ -3,7 +3,7 @@
 * [[Home]]
 * [[Instalation & requirements]]
 * [[Suggested Keybinds]]
-* [[Progression (Meta)]]
+* [[Progression Tree]]
 
 ### Mods
 
