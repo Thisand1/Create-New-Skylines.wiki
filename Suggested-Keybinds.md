@@ -1,4 +1,4 @@
-## Well, those are the keybinds I suggest, feel free to modify them
+## Well, those are the keybinds I suggest, feel free to do the keybinds you want :D
 
 1. Flying
 
