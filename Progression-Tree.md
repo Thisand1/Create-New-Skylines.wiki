@@ -6,4 +6,4 @@ Diagram
 
 
 *[POSTDATA]*
-Well, yeah, I say that AE2 needs to be used since midgame and lategame, it's from experience, if u don't like that? remember I play the modpack and see what can I get from each change I add via playing (I have 300+ hours of playtime on the modpack btw)
+Well, yeah, I'd say AE2 needs to be used in the mid- and late game. It's from experience. If you don't like that, remember that I play the modpack and see what I can get from each change I add while playing. I have over 300 hours of playtime on the modpack, by the way.
