@@ -7,7 +7,7 @@
 
 ### Mods
 
-* [[Create & Addons]]
+* [[Create & Addons (Clientside mods)]]
 * [[Mekanism & Technology Mods]]
 * [[AE2]]
 
@@ -15,6 +15,18 @@
 
 * [[Cooking Mods]]
 * [[Cooking Recipes (Meta)]]
+
+### Combat and Exploration
+
+* [[TACZ]]
+* [[Parcool & Movement Techs]]
+* [[Cataclysm]]
+
+### Server Admin
+
+* [[Optimization]]
+* [[Commands]]
+
 
 ### Combat and Exploration
 
