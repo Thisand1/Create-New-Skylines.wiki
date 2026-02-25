@@ -90,4 +90,4 @@
 
 1. Create: Curios Backtank (v1.0.1)
 
-        - adds the backtank to fit in the "backpack" slot in the curios menu
+    - adds the backtank to fit in the "backpack" slot in the curios menu
