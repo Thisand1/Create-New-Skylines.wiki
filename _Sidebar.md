@@ -7,7 +7,7 @@
 
 ### Mods
 
-* [[Create & Addons]]
+* [[Create & Addons (Clientside mods)]]
 * [[Mekanism & Technology Mods]]
 * [[AE2]]
 
