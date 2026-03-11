@@ -29,8 +29,24 @@
 1. Use "run.bat"
 1. Open "EULA.txt" and modify the 3rd line from "eula=false" to "eula=true"
 1. Add the mods to the "mods" folder and if you wish, modify server.properties so you can set certain configurations
-1. Do whatever the fuck you want now, cuz from now? You can modify the mod configs, server configs, and all, and make sure you installed the clientside version of the modpack so you can enter the server, and yes, you'll have to use localhost:(port you placed at server.properties) or any method you want, but if you're hosting AND playing in the same device? Just use Localhost method, and if YOU want someone to join the server? There are various methods, some are static IPs. And js search for
+1. Do whatever the fuck you want now, cuz from now? You can modify the mod configs, server configs, and all, and make sure you installed the clientside version of the modpack so you can enter the server, and yes, you'll have to use localhost:(port you placed at server.properties) or any method you want, but if you're hosting AND playing in the same device? Just use Localhost method, and if YOU want someone to join the server? There are various methods, some are static IPs, some are port forwarding, whatever, just do what works best for you
 
+## Installation steps for selfhosting in an Alpine Linux WSL container (Win11 host)
+1. Do the same process as the windows selfhosting steps
+1. After you do that, install the WSL container (skip this if you have installed it already)
+1. Open 1 tab of the WSL instance (\\wsl.localhost\ or \\wsl.localhost\Alpine\) and the other with the server files
+1. Drag n' drop the files of the server you done in Windows
+1. Open the WSL settings (If you can, make/modify a file called .wslconfig, but whatever)
+1. Modify both "Memory Size" and "Swap Size" to 13312 (it works for me, js do the way you want if it doesn't work for you)
+1. Disable "Hyper-V Firewall"
+1. Open a pwsh7 or legacy pwsh terminal as admin (It will be super useful for the networking part)
+1. Run `alpine config --default-user root` (It will be useful for package management)
+1. After you drag n' drop the files into the directory (inside WSL) that you want, just cd to the directory
+1. Inside the WSL terminal, kill it and start another one
+1. Use cd (alias for "change directory") to enter the directory where the files are at
+1. Run `chmod +x run.sh` so the run.sh can be used for running the server
+[...] 
+this isn't complete due I gotta use what I wrote on my notes about what I did in the Alpine Linux WSL container
 ### *OPTIONAL*
 Use the same JVM args I used for making this modpack, it works like a charm.
 [user_jvm_args.txt](https://github.com/user-attachments/files/25474913/user_jvm_args.txt)
