@@ -50,6 +50,36 @@
 
 14. In the WSL settings app, open it, disable the option called "Hyper-V Firewall" and set networking mode as "Mirrorred"
 15. In the terminal, execute "apk add openjdk17-jdk" and "apk add "openjdk17"
+16. Execute the run.sh via running the command "./run.sh"
+
+## Installation steps for selfhosting in an Alpine Linux WSL container (Win11 host) but we use arclight (yes, that unstable server type)
+1. Do all the steps in the native forge steps for the alpine linux WSL container
+1. Drag n' Drop the latest snapshot of Arclight, Trials version (you can get it from the official github or the website)
+1. Change the filename of the Arclight .jar, to something simple (eg: air.jar)
+1. Delete the original run.bat of doing the past steps
+1. Run "chmod +x (nameofyourjar)"
+1. Run "java (jvm args of your choice) -jar (nameofthe.jar)
+1. Make a file named "run.bat"
+1. In the terminal run "apk add bash"
+1. (OPTIONAL) use the same run.bat code as me:
+
+```java \
+  -Xmx6G \
+  -XX:MaxDirectMemorySize=3G \
+  -XX:+UnlockExperimentalVMOptions \
+  -XX:+UseG1GC \
+  -XX:G1NewSizePercent=20 \
+  -XX:G1ReservePercent=20 \
+  -XX:MaxGCPauseMillis=50 \
+  -XX:G1HeapRegionSize=16M \
+  -Djava.net.preferIPv4Stack=true \
+  -XX:+ExplicitGCInvokesConcurrent \
+  -jar air.jar \
+  nogui
+```
+1. Run "chmod +x run.bat"  
+1. Please don't use servercore on this kind of servers with the modlist 🥀 
+
 ### *OPTIONAL*
 Use the same JVM args I used for making this modpack, it works like a charm.
 [user_jvm_args.txt](https://github.com/user-attachments/files/25474913/user_jvm_args.txt)
