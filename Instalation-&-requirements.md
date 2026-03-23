@@ -45,8 +45,11 @@
 1. Inside the WSL terminal, kill it and start another one
 1. Use cd (alias for "change directory") to enter the directory where the files are at
 1. Run `chmod +x run.sh` so the run.sh can be used for running the server
-[...] 
-this isn't complete due I gotta use what I wrote on my notes about what I did in the Alpine Linux WSL container
+## WARNING!!
+**From the 13th step I assume you done static IPs or something!!**
+
+14. In the WSL settings app, open it, disable the option called "Hyper-V Firewall" and set networking mode as "Mirrorred"
+15. In the terminal, execute "apk add openjdk17-jdk" and "apk add "openjdk17"
 ### *OPTIONAL*
 Use the same JVM args I used for making this modpack, it works like a charm.
 [user_jvm_args.txt](https://github.com/user-attachments/files/25474913/user_jvm_args.txt)
